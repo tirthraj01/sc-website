@@ -16,7 +16,6 @@ export default function PrivacyPage() {
     <div className="min-h-screen bg-black text-zinc-100 flex flex-col justify-between selection:bg-[#F7931A]/20 selection:text-[#F7931A]">
       <main className="py-16 md:py-24">
         <Container className="max-w-3xl">
-          {/* Back link */}
           <Link
             href="/"
             className="inline-flex items-center gap-2 text-sm font-semibold text-[#F7931A] hover:text-[#F7931A] hover:underline mb-10 transition-colors"
@@ -24,12 +23,12 @@ export default function PrivacyPage() {
             <ArrowLeft className="w-4 h-4" />
             <span>Back to Stable Channels</span>
           </Link>
-
           <h1 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight mb-2">
             Privacy Policy &amp; Terms of Service
           </h1>
-          <p className="text-sm text-zinc-400 mb-10">Last updated: July 2026</p>
-
+          <p className="text-sm text-zinc-400 mb-10">
+            Last updated: December 2026
+          </p>
           <div className="bg-[#F7931A]/10 border-l-4 border-[#F7931A] p-5 rounded-r-xl mb-12">
             <p className="text-sm text-[#F7931A] leading-relaxed font-medium">
               <strong>Important Notice:</strong> Stable Channels is a
@@ -38,7 +37,6 @@ export default function PrivacyPage() {
               self-custody and Lightning Network usage, do not use this app.
             </p>
           </div>
-
           <div className="max-w-none space-y-8 text-base text-zinc-400 leading-relaxed">
             <section>
               <h2 className="text-xl font-bold text-white mb-3">
@@ -50,7 +48,6 @@ export default function PrivacyPage() {
                 custody of your funds at any time.
               </p>
             </section>
-
             <section>
               <h2 className="text-xl font-bold text-white mb-3">
                 Not a Cryptocurrency Exchange
@@ -70,7 +67,42 @@ export default function PrivacyPage() {
                 your funds.
               </p>
             </section>
-
+            <section>
+              <h2 className="text-xl font-bold text-white mb-3">
+                Stability Is Not a Promise
+              </h2>
+              <ul className="list-disc pl-6 space-y-2">
+                <li>
+                  Your balance is always bitcoin. The app shows a dollar value
+                  and tries to keep it steady, but you are holding bitcoin, not
+                  dollars, a stablecoin, or a bank deposit. Nothing in the app
+                  can be redeemed for US dollars.
+                </li>
+                <li>
+                  Keeping your balance stable is best-effort. Neither Stable
+                  Channels nor anyone else is obliged to add bitcoin to your
+                  channel, keep your balance stable, or keep offering stability
+                  at all. Stability can stop at any time, for example if our
+                  node or your device is offline, if a payment fails, if a
+                  channel closes, if the price moves sharply, or if we stop
+                  offering the service.
+                </li>
+                <li>
+                  The app shows how much bitcoin is on the other side of your
+                  channel helping keep you stable. That is shown for information
+                  only. It is not a contract, a promise, a guarantee, or a
+                  reserve held for you, and should not be read as one.
+                </li>
+                <li>
+                  Dollar amounts come from third-party price sources and are
+                  estimates. They can be wrong or late.
+                </li>
+                <li>
+                  If you are not comfortable holding bitcoin and its price
+                  swings, do not use Stable Channels.
+                </li>
+              </ul>
+            </section>
             <section>
               <h2 className="text-xl font-bold text-white mb-3">
                 Data Collection
@@ -79,7 +111,6 @@ export default function PrivacyPage() {
                 We collect a limited set of data necessary to operate the
                 app&apos;s core functionality.
               </p>
-
               <h3 className="text-lg font-semibold text-white mb-2">
                 Types of Data Collected
               </h3>
@@ -97,6 +128,12 @@ export default function PrivacyPage() {
                   instance.
                 </li>
                 <li>
+                  <strong>Contact Info (Email Address, optional)</strong> - If
+                  you choose to give us your email address in the app, we store
+                  it with your wallet&apos;s node identifier. An email is never
+                  required to use the app.
+                </li>
+                <li>
                   <strong>Usage Data (Other Usage Data)</strong> - Operational
                   and diagnostic data related to app performance and payment
                   execution.
@@ -105,8 +142,13 @@ export default function PrivacyPage() {
                   <strong>Push Notification Tokens</strong> - Device tokens are
                   stored to deliver payment and channel-related notifications.
                 </li>
+                <li>
+                  <strong>IP Addresses and Server Logs</strong> - When your
+                  device connects to our website, our API, or our Lightning
+                  node, our servers see its IP address and record it in server
+                  logs.
+                </li>
               </ul>
-
               <h3 className="text-lg font-semibold text-white mb-2">
                 How Data Is Used
               </h3>
@@ -114,15 +156,21 @@ export default function PrivacyPage() {
               <ul className="list-disc pl-6 space-y-1 mb-4">
                 <li>Enabling Lightning payments and channel management</li>
                 <li>Associating payments with a wallet/session</li>
-                <li>Maintaining service reliability and performance</li>
+                <li>
+                  Maintaining service reliability, security, and performance
+                </li>
                 <li>Delivering push notifications</li>
+                <li>Replying to you when you contact us</li>
+                <li>
+                  If you give us your email: sending occasional product news and
+                  offers, which you can unsubscribe from at any time
+                </li>
               </ul>
               <p>
-                We do not use data for advertising, marketing, or profiling
-                purposes.
+                We do not sell or rent your data, and we do not use it for
+                third-party advertising or advertising profiles.
               </p>
             </section>
-
             <section>
               <h2 className="text-xl font-bold text-white mb-3">
                 Data Linkage
@@ -133,45 +181,124 @@ export default function PrivacyPage() {
                 functionality.
               </p>
               <p>
-                We do not attempt to associate this data with real-world
-                identity (such as name, email, or physical identity).
+                If you give us your email address, it is linked to your
+                wallet&apos;s node identifier. Apart from that, we do not
+                attempt to associate data with your real-world identity, and we
+                do not use IP addresses to identify you.
               </p>
             </section>
-
             <section>
               <h2 className="text-xl font-bold text-white mb-3">No Tracking</h2>
               <p className="mb-2">We do not:</p>
-              <ul className="list-disc pl-6 space-y-1 mb-3">
+              <ul className="list-disc pl-6 space-y-1 mb-4">
                 <li>Track users across apps or websites</li>
                 <li>Share data with advertising networks or data brokers</li>
                 <li>Use third-party data for profiling</li>
               </ul>
               <p>
-                All data use is strictly first-party and limited to app
-                functionality.
+                We do not use third-party advertising, analytics, or tracking
+                SDKs in the app or on this website.
               </p>
             </section>
-
             <section>
               <h2 className="text-xl font-bold text-white mb-3">
                 Third-Party Services
               </h2>
-              <p className="mb-2">The app interacts with:</p>
-              <ul className="list-disc pl-6 space-y-1 mb-3">
+              <p className="mb-3">
+                To work, the app connects to the following services. Each one
+                sees your device&apos;s IP address when the app contacts it:
+              </p>
+              <ul className="list-disc pl-6 space-y-2 mb-6">
                 <li>
-                  Liquidity Service Providers (LSPs) for channel operations
+                  Our Lightning Service Provider (LSP), operated by Stable
+                  Channels, for channel operations
                 </li>
                 <li>
-                  Public price APIs (Kraken, Bitstamp, Coinbase, CoinGecko,
-                  Blockchain.com)
+                  Public blockchain data services (Blockstream and
+                  mempool.space) to read and broadcast Bitcoin transactions
+                </li>
+                <li>
+                  Lightning network graph data (Rapid Gossip Sync by Lightning
+                  Dev Kit) to find payment routes
+                </li>
+                <li>
+                  Public price APIs from exchanges and aggregators (such as
+                  Kraken, Coinbase, Bitstamp, Bitfinex, and CoinGecko) for the
+                  BTC/USD price
+                </li>
+                <li>
+                  Google Firebase Cloud Messaging (Android) and Apple Push
+                  Notification service (iOS) to deliver push notifications
+                </li>
+                <li>
+                  Any Lightning address or payment service you choose to pay
                 </li>
               </ul>
               <p>
+                If you email us, your message is handled by our email provider.
                 These services are required for core functionality. We do not
                 use third-party advertising or tracking SDKs.
               </p>
             </section>
-
+            <section>
+              <h2 className="text-xl font-bold text-white mb-3">
+                Data Retention
+              </h2>
+              <ul className="list-disc pl-6 space-y-2 mb-6">
+                <li>
+                  <strong>Server logs, including IP addresses</strong> -
+                  typically kept for about 30 days, then deleted.
+                </li>
+                <li>
+                  <strong>Email address</strong> - kept until you ask us to
+                  delete it.
+                </li>
+                <li>
+                  <strong>Push notification tokens</strong> - kept while you use
+                  the app, or until you ask us to delete them.
+                </li>
+                <li>
+                  <strong>
+                    Payment, channel, and wallet-identifier records
+                  </strong>{' '}
+                  - kept for accounting, security, and dispute resolution,
+                  because they are needed to operate and settle Lightning
+                  channels.
+                </li>
+              </ul>
+            </section>
+            <section>
+              <h2 className="text-xl font-bold text-white mb-3">
+                Your Choices and Deletion
+              </h2>
+              <ul className="list-disc pl-6 space-y-2 mb-6">
+                <li>
+                  To have your email address and push notification token
+                  deleted, email{' '}
+                  <a
+                    className="text-[#F7931A] hover:underline"
+                    href="mailto:support@stablechannels.com"
+                  >
+                    support@stablechannels.com
+                  </a>{' '}
+                  from the address you gave us, or include your wallet&apos;s
+                  node ID. We will delete them within 30 days.
+                </li>
+                <li>
+                  Payment and channel records are not deleted on request, for
+                  the reasons above.
+                </li>
+                <li>
+                  You can unsubscribe from our emails at any time, and turn off
+                  push notifications in your device settings.
+                </li>
+                <li>
+                  Deleting the app removes the wallet data stored on your
+                  device. Move your funds out and back up your seed phrase
+                  first: we cannot recover them.
+                </li>
+              </ul>
+            </section>
             <section>
               <h2 className="text-xl font-bold text-white mb-3">
                 Self-Custody
@@ -189,7 +316,6 @@ export default function PrivacyPage() {
                 </li>
               </ul>
             </section>
-
             <section>
               <h2 className="text-xl font-bold text-white mb-3">
                 Operational Requirements
@@ -200,21 +326,21 @@ export default function PrivacyPage() {
                   coordination
                 </li>
                 <li>Push notifications may be used to wake the app</li>
-                <li>Extended offline periods may impact channel stability</li>
+                <li>
+                  Extended offline periods can stop stability payments and can
+                  lead to your channel being closed
+                </li>
               </ul>
             </section>
-
             <section>
               <h2 className="text-xl font-bold text-white mb-3">
                 Channel Duration
               </h2>
               <p>
-                Channels are not guaranteed to remain open. While we target a
-                minimum duration, channels may close due to protocol conditions
-                or counterparty actions.
+                Channels are not guaranteed to stay open and may close at any
+                time, due to protocol conditions or the actions of either side.
               </p>
             </section>
-
             <section>
               <h2 className="text-xl font-bold text-white mb-3">
                 No Guarantees
@@ -226,10 +352,30 @@ export default function PrivacyPage() {
               <ul className="list-disc pl-6 space-y-1">
                 <li>No guarantees of uptime, stability, or performance</li>
                 <li>Transactions are irreversible</li>
+                <li>
+                  No guarantee that your balance will stay stable or keep its
+                  dollar value
+                </li>
                 <li>You assume all risk, including potential loss of funds</li>
+                <li>
+                  Nothing here is financial, investment, legal, or tax advice
+                </li>
+                <li>
+                  To the fullest extent the law allows, Stable Channels is not
+                  liable for any loss, including loss of funds, loss of value,
+                  or lost profits
+                </li>
               </ul>
             </section>
-
+            <section>
+              <h2 className="text-xl font-bold text-white mb-3">
+                Your Responsibility
+              </h2>
+              <p>
+                You are responsible for making sure your use of the app is legal
+                where you live, and for any taxes.
+              </p>
+            </section>
             <section>
               <h2 className="text-xl font-bold text-white mb-3">Open Source</h2>
               <p>
@@ -244,27 +390,24 @@ export default function PrivacyPage() {
                 </a>
               </p>
             </section>
-
             <section>
               <h2 className="text-xl font-bold text-white mb-3">Changes</h2>
               <p>We may update this policy. Updates will be posted here.</p>
             </section>
-
             <section>
               <h2 className="text-xl font-bold text-white mb-3">Contact</h2>
               <p>
                 <a
-                  href="mailto:tony@stablechannels.com"
-                  className="text-blue-600 hover:underline font-medium"
+                  className="text-[#F7931A] hover:underline"
+                  href="mailto:support@stablechannels.com"
                 >
-                  tony@stablechannels.com
+                  support@stablechannels.com
                 </a>
               </p>
             </section>
           </div>
         </Container>
       </main>
-
       <footer className="bg-gray-900 py-8 border-t border-gray-800">
         <Container className="max-w-3xl text-center text-xs text-gray-400">
           <p>
