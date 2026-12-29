@@ -59,6 +59,7 @@ export const footerSections: FooterSection[] = [
     iconName: 'fileText',
     links: [
       { label: 'All Links & Resources', href: '/link-resources' },
+      { label: 'About', href: '/about' },
       {
         label: 'Delving Bitcoin Deep Dive',
         href: 'https://delvingbitcoin.org/t/stable-channels-peer-to-peer-dollar-balances-on-lightning/875',
